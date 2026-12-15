@@ -27,3 +27,30 @@ Generate a controlled benign test event and trace it through collection, enrichm
 
 ## Evidence policy
 This is a sanitized personal lab case study. Live configurations, credentials, customer data and screenshots containing sensitive information are excluded. Reported observations are based on project history, not an independent audit.
+
+
+## Visual evidence
+
+### Geographic event enrichment
+
+![Geographic event enrichment](../geographic-events.png)
+
+Sanitized point-in-time homelab screenshot.
+
+### Security event feed
+
+![Security event feed](../event-feed.png)
+
+Sanitized point-in-time homelab screenshot.
+
+### SOC monitoring dashboard
+
+![SOC monitoring dashboard](../soc-monitoring.png)
+
+Sanitized point-in-time homelab screenshot.
+
+### Local AI investigation center
+
+![Local AI investigation center](../ai-investigation.png)
+
+Sanitized point-in-time homelab screenshot.
