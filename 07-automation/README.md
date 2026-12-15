@@ -27,3 +27,12 @@ Replay synthetic events, including duplicates and missing fields; confirm expect
 
 ## Evidence policy
 This is a sanitized personal lab case study. Live configurations, credentials, customer data and screenshots containing sensitive information are excluded. Reported observations are based on project history, not an independent audit.
+
+
+## Visual evidence
+
+### Actionable notification delivery workflow
+
+![Actionable notification delivery workflow](../notification-workflow.png)
+
+Sanitized point-in-time homelab screenshot.
