@@ -27,3 +27,12 @@ Test polling, log timestamps and a controlled monitoring outage.
 
 ## Evidence policy
 This is a sanitized personal lab case study. Live configurations, credentials, customer data and screenshots containing sensitive information are excluded. Reported observations are based on project history, not an independent audit.
+
+
+## Visual evidence
+
+### LibreNMS firewall monitoring
+
+![LibreNMS firewall monitoring](../infrastructure-monitoring.png)
+
+Sanitized point-in-time homelab screenshot.
